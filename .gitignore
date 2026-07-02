@@ -1,0 +1,14 @@
+# Compiled binary
+starrunner
+
+# Save data (this is generated per-player, shouldn't be in the repo)
+highscore.txt
+
+# Build artifacts
+*.o
+*.out
+
+# OS/editor cruft
+.DS_Store
+*.swp
+.vscode/
