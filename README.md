@@ -5,7 +5,7 @@ A side-scrolling shoot-'em-up that runs entirely in your terminal — no graphic
 You fly a little `>` around the left edge of the screen, shoot enemies coming at you from the right, dodge or tank hits, grab power-ups, and try to survive as long as possible while the difficulty ramps up. There's a boss fight every 5 levels, and your high score is saved to disk so you can try to beat it next time.
 
 ![gameplay is text-based, imagine colorful ASCII characters flying across your terminal]
-<img width="800" height="166" alt="image" src="https://github.com/user-attachments/assets/f263e9f7-1273-4184-b6fb-911c15e9bdd0" />
+<img width="800" height="166" alt="gameplay_star_racer-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/f8304436-d085-4049-be18-514662f1b213" />
 
 ## Why I built this
 
